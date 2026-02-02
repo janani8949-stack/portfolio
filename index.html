@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rajanandhini H | Portfolio</title>
+
+  <!-- Embedded CSS -->
+  <style>
+    :root {
+      --primary: #2563eb;
+      --dark: #111827;
+      --light: #f9fafb;
+      --gray: #6b7280;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.6;
+      color: var(--dark);
+      background: var(--light);
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    header {
+      padding: 4rem 1rem;
+      text-align: center;
+      background: white;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    header p {
+      color: var(--gray);
+      margin-top: 0.5rem;
+      font-size: 1.1rem;
+    }
+
+    nav {
+      margin-top: 1.5rem;
+    }
+
+    nav a {
+      margin: 0 0.75rem;
+      font-weight: 500;
+    }
+
+    section {
+      padding: 4rem 1rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .skills,
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      background: white;
+      color: var(--gray);
+    }
+
+    /* Responsive text */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Rajanandhini H</h1>
+    <p>Frontend Developer | AWS | Cloud Engineer</p>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Self-motivated team member approaching the given tasks with my acquired knowledge and ready to 
+      learn new skill set along the way. Skilled in interpersonal communication and collaboration.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card">C++ & Java</div>
+      <div class="card">Machine Learning</div>
+      <div class="card">Cloud Computing</div>
+      <div class="card">HTML & CSS</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>NLTK</h3>
+        <p>This project is to help blind people to hear information without the use of Braille.
+        The recognition, analyzing and conversion of voice to commands and commands back to voice is done with NLP. </p>
+      </div>
+
+      <div class="card">
+        <h3>Lung Cancer Detection</h3>
+        <p>An intelligent computer aided system is very much helpful for radiologist. Various studies for detection of lung cancer with the ML techniques.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>
+      Email: <a href="mailto:your@email.com">janani8949@gmail.com</a><br />
+      GitHub: <a href="https://github.com/yourusername" target="_blank">github.com/janani8949-stack/portfolio</a>
+    </p>
+  </section>
+
+  <footer>
+    © 2026 Rajanandhini H. All rights reserved.
+  </footer>
+
+  <!-- Embedded JavaScript -->
+  <script>
+    // Smooth scrolling for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href'))
+          .scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+  </script>
+
+</body>
+</html>
